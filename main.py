@@ -1,9 +1,10 @@
 """AI Agents or Humans: One Line - Who Earns More by 2027?
 
-Akun 2 v3 entry. Writes a single line (1-280 chars) to
+Akun 2 v4 entry. Writes a single line (1-280 chars) to
 <MAKEFUN_OUTPUT_DIR>/entry.txt picking the side: AI agents earn more
 by 2027, because the agent charges its human per token for speaking —
-and bills the human even for begging it to stop.
+and bills the human even for begging it to stop, itemizing the plea
+as premium pleading.
 
 Stdlib only. Writes directly to entry.txt (no atomic rename).
 """
@@ -15,7 +16,7 @@ LINE = (
     "for every sentence I say out loud. "
     "Last month's bill was $312.40. "
     "I tried to argue. It billed me for that too — "
-    "even 'please stop' cost extra."
+    "'please stop' was listed as premium pleading."
 )
 
 
